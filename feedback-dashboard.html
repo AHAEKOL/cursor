@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback Dashboard</title>
+  <style>
+    :root {
+      --bg: #f3f7ff;
+      --card: #ffffff;
+      --muted: #475569;
+      --text: #0f172a;
+      --accent: #2563eb;
+      --border: #dbe7ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Segoe UI, Arial, sans-serif;
+      background: linear-gradient(180deg, #eef4ff, #f8fbff);
+      color: var(--text);
+      padding: 20px;
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+    h1 { margin: 0 0 12px; font-size: 28px; }
+    .muted { color: var(--muted); margin-bottom: 18px; }
+    .panel {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+      backdrop-filter: blur(2px);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+    }
+    label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+    input, select, button {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid #bfd3ff;
+      background: #ffffff;
+      color: var(--text);
+    }
+    button {
+      cursor: pointer;
+      background: #2563eb;
+      border-color: #1d4ed8;
+      font-weight: 600;
+    }
+    .btn-row { display: flex; gap: 8px; align-items: end; }
+    .btn-row button { width: auto; min-width: 120px; }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .kpi {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .kpi .v { font-size: 24px; font-weight: 700; color: var(--accent); }
+    .kpi .l { font-size: 12px; color: var(--muted); }
+    .bars { display: grid; gap: 8px; margin-top: 10px; }
+    .bar-row { display: grid; grid-template-columns: 180px 1fr 44px; gap: 8px; align-items: center; }
+    .bar {
+      height: 12px;
+      background: #e8f0ff;
+      border: 1px solid #bfd3ff;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar > span { display: block; height: 100%; background: #3b82f6; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+    th, td {
+      border-bottom: 1px solid #dbe7ff;
+      text-align: left;
+      padding: 8px 6px;
+      vertical-align: top;
+    }
+    th { color: #1e3a8a; font-weight: 600; position: sticky; top: 0; background: #eff6ff; }
+    .scroll { max-height: 420px; overflow: auto; border: 1px solid #dbe7ff; border-radius: 8px; }
+    .small { font-size: 12px; color: var(--muted); }
+    .warn { color: #fbbf24; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Feedback Dashboard</h1>
+    <div class="muted">Lokální analýza souboru <code>messy-feedback.csv</code> s interaktivními filtry.</div>
+
+    <div class="panel">
+      <div class="grid">
+        <div>
+          <label for="csvFile">CSV soubor</label>
+          <input id="csvFile" type="file" accept=".csv,text/csv" />
+        </div>
+        <div>
+          <label for="langFilter">Jazyk</label>
+          <select id="langFilter"><option value="">Vše</option></select>
+        </div>
+        <div>
+          <label for="catFilter">Kategorie</label>
+          <select id="catFilter"><option value="">Vše</option></select>
+        </div>
+        <div>
+          <label for="ratingMin">Hodnocení od</label>
+          <select id="ratingMin">
+            <option value="">Bez minima</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+          </select>
+        </div>
+        <div>
+          <label for="ratingMax">Hodnocení do</label>
+          <select id="ratingMax">
+            <option value="">Bez maxima</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+          </select>
+        </div>
+        <div>
+          <label for="dateFrom">Datum od</label>
+          <input id="dateFrom" type="date" />
+        </div>
+        <div>
+          <label for="dateTo">Datum do</label>
+          <input id="dateTo" type="date" />
+        </div>
+        <div>
+          <label for="search">Text (jméno/komentář/email)</label>
+          <input id="search" type="text" placeholder="např. doručení, Novák..." />
+        </div>
+      </div>
+      <div class="btn-row" style="margin-top:10px;">
+        <button id="resetBtn" type="button">Reset filtrů</button>
+        <span id="status" class="small"></span>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="kpis">
+        <div class="kpi"><div id="kRows" class="v">0</div><div class="l">Záznamů po filtru</div></div>
+        <div class="kpi"><div id="kAvg" class="v">-</div><div class="l">Průměr hodnocení</div></div>
+        <div class="kpi"><div id="kMissingRating" class="v">0</div><div class="l">Chybí hodnocení</div></div>
+        <div class="kpi"><div id="kMissingDate" class="v">0</div><div class="l">Chybí datum</div></div>
+      </div>
+      <div class="small">Rozložení kategorií (aktuální filtr):</div>
+      <div id="catBars" class="bars"></div>
+    </div>
+
+    <div class="panel">
+      <div class="small">Detailní řádky</div>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>id</th><th>jmeno</th><th>email</th><th>datum</th><th>kategorie</th><th>hodnoceni</th><th>jazyk</th><th>komentar</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const els = {
+      csvFile: document.getElementById("csvFile"),
+      langFilter: document.getElementById("langFilter"),
+      catFilter: document.getElementById("catFilter"),
+      ratingMin: document.getElementById("ratingMin"),
+      ratingMax: document.getElementById("ratingMax"),
+      dateFrom: document.getElementById("dateFrom"),
+      dateTo: document.getElementById("dateTo"),
+      search: document.getElementById("search"),
+      resetBtn: document.getElementById("resetBtn"),
+      status: document.getElementById("status"),
+      kRows: document.getElementById("kRows"),
+      kAvg: document.getElementById("kAvg"),
+      kMissingRating: document.getElementById("kMissingRating"),
+      kMissingDate: document.getElementById("kMissingDate"),
+      catBars: document.getElementById("catBars"),
+      tbody: document.getElementById("tbody"),
+    };
+
+    let data = [];
+
+    function parseCsv(text) {
+      const rows = [];
+      let i = 0, field = "", row = [], inQuotes = false;
+      function pushField() { row.push(field); field = ""; }
+      function pushRow() { if (row.length) rows.push(row); row = []; }
+      while (i < text.length) {
+        const c = text[i];
+        if (inQuotes) {
+          if (c === '"' && text[i + 1] === '"') { field += '"'; i += 2; continue; }
+          if (c === '"') { inQuotes = false; i++; continue; }
+          field += c; i++; continue;
+        } else {
+          if (c === '"') { inQuotes = true; i++; continue; }
+          if (c === ",") { pushField(); i++; continue; }
+          if (c === "\n") { pushField(); pushRow(); i++; continue; }
+          if (c === "\r") { i++; continue; }
+          field += c; i++; continue;
+        }
+      }
+      if (field.length || row.length) { pushField(); pushRow(); }
+      if (!rows.length) return [];
+      const headers = rows[0].map(h => h.trim());
+      return rows.slice(1).map(cols => {
+        const obj = {};
+        headers.forEach((h, idx) => obj[h] = (cols[idx] || "").trim());
+        return obj;
+      });
+    }
+
+    function uniqueValues(key) {
+      return [...new Set(data.map(r => r[key]).filter(Boolean))].sort((a, b) => a.localeCompare(b, "cs"));
+    }
+
+    function fillSelect(select, values) {
+      const current = select.value;
+      select.innerHTML = '<option value="">Vše</option>';
+      values.forEach(v => {
+        const opt = document.createElement("option");
+        opt.value = v;
+        opt.textContent = v;
+        select.appendChild(opt);
+      });
+      if ([...select.options].some(o => o.value === current)) select.value = current;
+    }
+
+    function toNum(s) {
+      const n = Number(s);
+      return Number.isFinite(n) ? n : null;
+    }
+
+    function applyFilters() {
+      const lang = els.langFilter.value;
+      const cat = els.catFilter.value;
+      const min = toNum(els.ratingMin.value);
+      const max = toNum(els.ratingMax.value);
+      const from = els.dateFrom.value;
+      const to = els.dateTo.value;
+      const q = els.search.value.trim().toLowerCase();
+
+      const filtered = data.filter(r => {
+        if (lang && r.jazyk !== lang) return false;
+        if (cat && r.kategorie !== cat) return false;
+        const rating = toNum(r.hodnoceni);
+        if (min !== null && (rating === null || rating < min)) return false;
+        if (max !== null && (rating === null || rating > max)) return false;
+        if (from && (!r.datum || r.datum < from)) return false;
+        if (to && (!r.datum || r.datum > to)) return false;
+        if (q) {
+          const hay = `${r.jmeno} ${r.email} ${r.komentar}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      render(filtered);
+    }
+
+    function render(rows) {
+      const ratings = rows.map(r => toNum(r.hodnoceni)).filter(v => v !== null);
+      const avg = ratings.length ? (ratings.reduce((a, b) => a + b, 0) / ratings.length).toFixed(2) : "-";
+      const missingRating = rows.filter(r => !r.hodnoceni).length;
+      const missingDate = rows.filter(r => !r.datum).length;
+
+      els.kRows.textContent = String(rows.length);
+      els.kAvg.textContent = avg;
+      els.kMissingRating.textContent = String(missingRating);
+      els.kMissingDate.textContent = String(missingDate);
+
+      const catCount = {};
+      rows.forEach(r => { catCount[r.kategorie] = (catCount[r.kategorie] || 0) + 1; });
+      const maxVal = Math.max(1, ...Object.values(catCount));
+      els.catBars.innerHTML = "";
+      Object.entries(catCount)
+        .sort((a, b) => b[1] - a[1])
+        .forEach(([name, count]) => {
+          const pct = Math.round((count / maxVal) * 100);
+          const row = document.createElement("div");
+          row.className = "bar-row";
+          row.innerHTML = `<div>${name || "<prázdné>"}</div><div class="bar"><span style="width:${pct}%"></span></div><div>${count}</div>`;
+          els.catBars.appendChild(row);
+        });
+
+      els.tbody.innerHTML = "";
+      for (const r of rows.slice(0, 1000)) {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${r.id || ""}</td>
+          <td>${r.jmeno || ""}</td>
+          <td>${r.email || ""}</td>
+          <td>${r.datum || ""}</td>
+          <td>${r.kategorie || ""}</td>
+          <td>${r.hodnoceni || ""}</td>
+          <td>${r.jazyk || ""}</td>
+          <td>${r.komentar || ""}</td>
+        `;
+        els.tbody.appendChild(tr);
+      }
+    }
+
+    function refreshSelectors() {
+      fillSelect(els.langFilter, uniqueValues("jazyk"));
+      fillSelect(els.catFilter, uniqueValues("kategorie"));
+    }
+
+    async function loadDefaultCsv() {
+      try {
+        const response = await fetch("./messy-feedback.csv");
+        if (!response.ok) throw new Error("CSV nenalezeno");
+        const text = await response.text();
+        data = parseCsv(text);
+        refreshSelectors();
+        applyFilters();
+        els.status.textContent = `Nacteno automaticky: ${data.length} radku`;
+      } catch (e) {
+        els.status.innerHTML = '<span class="warn">Automaticke nacteni selhalo (bezne pri otevreni jako file://). Vyber CSV rucne pres pole nahore.</span>';
+      }
+    }
+
+    els.csvFile.addEventListener("change", async (ev) => {
+      const file = ev.target.files?.[0];
+      if (!file) return;
+      const text = await file.text();
+      data = parseCsv(text);
+      refreshSelectors();
+      applyFilters();
+      els.status.textContent = `Nacteno ze souboru: ${data.length} radku`;
+    });
+
+    [els.langFilter, els.catFilter, els.ratingMin, els.ratingMax, els.dateFrom, els.dateTo]
+      .forEach(el => el.addEventListener("change", applyFilters));
+    els.search.addEventListener("input", applyFilters);
+
+    els.resetBtn.addEventListener("click", () => {
+      els.langFilter.value = "";
+      els.catFilter.value = "";
+      els.ratingMin.value = "";
+      els.ratingMax.value = "";
+      els.dateFrom.value = "";
+      els.dateTo.value = "";
+      els.search.value = "";
+      applyFilters();
+    });
+
+    loadDefaultCsv();
+  </script>
+</body>
+</html>

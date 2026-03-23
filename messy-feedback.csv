@@ -1,0 +1,188 @@
+id,jmeno,email,datum,kategorie,hodnoceni,komentar,jazyk
+1,Jan Novák,jan.novak@email.cz,2026-01-15,produkt,4,Velmi dobrý produkt. Splnil očekávání.,cs
+2,Marie Svobodová,marie.s@gmail.com,2026-01-16,zakaznicka podpora,5,Výborná komunikace s podporou.,cs
+3,Peter Horváth,peter.h@centrum.sk,2026-01-17,dodani,3,Doručení trvalo déle než bylo slíbeno.,sk
+4,John Smith,john.smith@company.com,2026-01-18,produkt,4,Great product overall. Would recommend to friends.,en
+5,Eva Kučerová,eva.k@seznam.cz,2026-01-19,cena,2,Příliš drahé za to co nabízíte.,cs
+6,Tomáš Dvořák,tomas.d@email.cz,2026-01-20,produkt,4,Skvělá kvalita zpracování a design.,cs
+7,Anna Procházková,,2026-01-21,celkova spokojenost,4,Celkově spokojená s nákupem.,cs
+8,Lukáš Černý,lukas.c@firma.cz,2026-01-22,zakaznicka podpora,5,Rychlá reakce na reklamaci. Děkuji!,cs
+9,Zuzana Králová,zuzana.k@post.sk,2026-01-23,dodani,4,Balík přišel v pořádku a včas.,sk
+10,Michael Brown,m.brown@outlook.com,2026-01-24,cena,2,Too expensive compared to competitors.,en
+11,Jana Veselá,jana.v@email.cz,2026-01-25,produkt,5,Perfektní! Přesně to co jsem hledala.,cs
+12,Martin Pokorný,martin.p@gmail.com,2026-01-26,celkova spokojenost,5,Velmi spokojený se vším.,cs
+13,Katarína Tóthová,katka.t@azet.sk,2026-01-27,zakaznicka podpora,1,Nikdo mi neodpověděl na email ani po týdnu!,sk
+14,Robert Němec,robert.n@email.cz,,produkt,4,Dobrý produkt za rozumnou cenu.,cs
+15,Sarah Johnson,s.johnson@gmail.com,2026-01-29,dodani,4,Fast shipping. Well packed.,en
+16,Pavel Šťastný,pavel.s@centrum.cz,2026-01-30,cena,1,Neodpovídá kvalita ceně. Zklamání.,cs
+17,Tereza Marková,tereza.m@email.cz,2026-01-31,produkt,5,Úžasný produkt! Kupuji znovu.,cs
+18,Ondřej Fiala,ondrej.f@seznam.cz,2026-02-01,dodani,3,Balík byl mírně poškozený při přepravě.,cs
+19,Emma Wilson,emma.w@yahoo.com,2026-02-02,zakaznicka podpora,5,Amazing support team! Very helpful.,en
+20,Marek Holub,marek.h@email.cz,,celkova spokojenost,,Nemám co vytknout.,cs
+21,Ivana Nováková,ivana.n@post.sk,2026-02-04,produkt,4,Kvalitný výrobok. Odporúčam.,sk
+22,David Kříž,david.k@firma.cz,2026-02-05,zakaznicka podpora,2,Dlouhá čekací doba na telefonu.,cs
+23,Linda Harris,l.harris@gmail.com,2026-02-06,produkt,4,Good quality but packaging could be better.,en
+24,Petr Sedláček,petr.s@email.cz,2026-02-07,cena,3,Za tu cenu celkem ok.,cs
+25,Alena Horáková,alena.h@centrum.cz,2026-02-08,dodani,5,Expresní doručení do druhého dne!,cs
+26,Jakub Beneš,jakub.b@gmail.com,2026-02-09,produkt,4,Solidní kvalita. Doporučuji.,cs
+27,Monika Pospíšilová,monika.p@email.cz,2026-02-10,celkova spokojenost,4,Spokojená zákaznice. Vrátím se.,cs
+28,Richard Kopecký,richard.k@seznam.cz,2026-02-11,zakaznicka podpora,3,Podpora odpovídá ale pomalu.,cs
+29,James Taylor,j.taylor@company.com,2026-02-12,celkova spokojenost,4,Very satisfied with the purchase.,en
+30,Markéta Urbanová,marketa.u@email.cz,2026-02-13,produkt,5,Top kvalita! Nejlepší co jsem měla.,cs
+31,Filip Červenka,filip.c@firma.cz,,cena,3,Mohlo by být levnější.,cs
+32,Barbora Vlková,,2026-02-15,dodani,1,Objednávka přišla po 3 týdnech! Nepřijatelné.,cs
+33,Štefan Kováč,stefan.k@azet.sk,2026-02-16,produkt,4,Celkom dobrý produkt na bežné použitie.,sk
+34,Jennifer Davis,j.davis@outlook.com,2026-02-17,produkt,3,Average quality. Nothing special.,en
+35,Václav Jelínek,vaclav.j@email.cz,2026-02-18,zakaznicka podpora,5,Fantastická podpora! Vyřešili to hned.,cs
+36,Hana Šimková,hana.s@centrum.cz,2026-02-19,celkova spokojenost,4,Celkově kladné hodnocení.,cs
+37,Daniel Marek,daniel.m@gmail.com,2026-02-20,produkt,4,Dobrý produkt. Funguje jak má.,cs
+38,Lucie Dvořáková,lucie.d@email.cz,2026-02-21,cena,2,Předražené. Jinde koupíte levněji.,cs
+39,William Anderson,w.anderson@gmail.com,2026-02-22,dodani,5,Perfect delivery experience.,en
+40,Radek Tůma,radek.t@firma.cz,2026-02-23,dodani,4,Doručení v pořádku. Bez problémů.,cs
+41,Simona Blažková,simona.b@post.sk,2026-02-24,produkt,5,Výborná kvalita. Som veľmi spokojná.,sk
+42,Michal Kratochvíl,michal.k@email.cz,,zakaznicka podpora,3,Průměrná zkušenost s reklamací.,cs
+43,Petra Zemanová,petra.z@seznam.cz,2026-02-26,celkova spokojenost,5,Absolutně perfektní! 10 z 10!,cs
+44,Oliver Martin,o.martin@company.com,2026-02-27,cena,1,Way too overpriced for what you get.,en
+45,Veronika Vlčková,veronika.v@email.cz,2026-02-28,produkt,4,Hezký design a dobrá funkčnost.,cs
+46,Adam Procházka,adam.p@centrum.cz,,cena,3,Cena odpovídá kvalitě.,cs
+47,Kristýna Malá,kristyna.m@gmail.com,2026-03-02,dodani,1,Kurýr mi nezavolal a balík nechal u sousedů.,cs
+48,Ján Horňák,jan.h@azet.sk,2026-03-03,zakaznicka podpora,4,Ochotný personál. Rýchle riešenie.,sk
+49,Elizabeth Clark,e.clark@yahoo.com,2026-03-04,produkt,4,Good product. Met my expectations.,en
+50,Jiří Adamec,jiri.a@email.cz,2026-03-05,produkt,5,Výborné! Kupuji už podruhé.,cs
+51,Nikola Brožová,nikola.b@firma.cz,2026-03-06,celkova spokojenost,4,Spokojená. Příště nakoupím zase.,cs
+52,Roman Janda,roman.j@seznam.cz,2026-03-07,produkt,4,Kvalitní produkt za rozumné peníze.,cs
+53,Klára Veselá,klara.v@email.cz,2026-03-08,zakaznicka podpora,1,Hrozná zkušenost! Neochota a arogance.,cs
+54,Matthew White,m.white@outlook.com,2026-03-09,dodani,4,Delivery was fine. No issues.,en
+55,Tomáš Polák,tomas.p@centrum.cz,2026-03-10,cena,,Cena je taková jaká je.,cs
+56,Lenka Říhová,lenka.r@gmail.com,,produkt,4,Pěkný produkt. Doporučuji známým.,cs
+57,Stanislav Bartoš,stanislav.b@email.cz,2026-03-12,dodani,5,Super rychlé doručení!,cs
+58,Mária Kováčová,maria.k@post.sk,2026-03-13,celkova spokojenost,4,Spokojná so všetkým. Ďakujem.,sk
+59,Christopher Lee,c.lee@gmail.com,2026-03-14,zakaznicka podpora,2,Had to wait 45 minutes on hold.,en
+60,Vladimír Navrátil,vladimir.n@email.cz,2026-03-15,produkt,5,Nejlepší nákup roku!,cs
+61,Dagmar Šulcová,dagmar.s@firma.cz,2026-03-16,cena,3,Poměr cena/výkon je průměrný.,cs
+62,Patrik Molnár,patrik.m@azet.sk,2026-03-17,dodani,2,Balík prišiel poškodený.,sk
+63,Kateřina Havlíčková,katerina.h@email.cz,2026-03-18,zakaznicka podpora,5,Profesionální přístup. Díky!,cs
+64,Daniel Brown,d.brown@company.com,2026-03-19,produkt,5,Excellent quality product!,en
+65,Zdeněk Pešek,zdenek.p@seznam.cz,2026-03-20,produkt,4,Solidní produkt bez vad.,cs
+66,Renáta Fialová,renata.f@email.cz,,celkova spokojenost,5,Skvělý obchod! Vřele doporučuji.,cs
+67,Igor Kučera,igor.k@centrum.cz,2026-03-23,produkt,3,Nadprůměrný produkt.,cs
+68,Soňa Dostálová,sona.d@gmail.com,2026-03-24,dodani,4,Doručení proběhlo bez komplikací.,cs
+69,Alexandra Scott,a.scott@yahoo.com,2026-03-25,cena,3,Fair price for the quality.,en
+70,Miloš Řezníček,milos.r@email.cz,,cena,2,Moc drahé na můj rozpočet.,cs
+71,Gabriela Nová,gabriela.n@firma.cz,2026-03-27,produkt,5,Absolutně perfektní produkt!,cs
+72,Vojtěch Hrubý,vojtech.h@post.sk,2026-03-28,zakaznicka podpora,3,Podpora funguje ale mohla by být rychlejší.,sk
+73,Jessica Thompson,j.thompson@outlook.com,2026-03-29,celkova spokojenost,4,Mostly satisfied. Good experience.,en
+74,Radka Čížková,radka.c@email.cz,2026-03-30,celkova spokojenost,4,Dobrá zkušenost. Nic extra ale solidní.,cs
+75,Jaroslav Růžička,jaroslav.r@seznam.cz,,dodani,5,Kurýr velmi příjemný. Rychlé doručení.,cs
+76,Andrea Balážová,andrea.b@azet.sk,2026-04-01,produkt,4,Produkt v poriadku. Nič výnimočné.,sk
+77,Nathan Moore,n.moore@gmail.com,2026-04-02,produkt,4,Decent product. Good value.,en
+78,Milena Kratochvílová,milena.k@email.cz,2026-04-03,zakaznicka podpora,4,Ochotná podpora. Spokojená.,cs
+79,Břetislav Horáček,bretislav.h@firma.cz,2026-04-04,produkt,,Produkt dorazil ale nestíhám hodnotit.,cs
+80,Iveta Gregorová,iveta.g@centrum.cz,2026-04-05,celkova spokojenost,3,Průměrné. Nic špatného ale ani nic wow.,cs
+81,Samuel Varga,samuel.v@azet.sk,2026-04-06,dodani,4,Doručenie bolo v poriadku.,sk
+82,Laura Jackson,l.jackson@company.com,2026-04-07,dodani,1,Package was completely damaged!,en
+83,Alžběta Veselá,alzbeta.v@email.cz,2026-04-09,produkt,5,Krásný produkt. Překonal má očekávání.,cs
+84,Dominik Slavík,dominik.s@gmail.com,2026-04-10,cena,4,Za tu kvalitu ferová cena.,cs
+85,Adéla Marešová,adela.m@email.cz,2026-04-11,zakaznicka podpora,5,Reklamace vyřízena do 24 hodin! Super.,cs
+86,Robert Taylor,r.taylor@outlook.com,2026-04-12,produkt,1,Terrible quality. Want my money back.,en
+87,Štěpán Novotný,stepan.n@firma.cz,2026-04-13,celkova spokojenost,4,Dobrý obchod. Vrátím se.,cs
+88,Naděžda Kubíčková,nadezda.k@email.cz,2026-04-14,produkt,4,Kvalitní zboží. Doporučuji.,cs
+89,Maroš Kučera,maros.k@azet.sk,2026-04-15,dodani,1,Kuriér nedoniesol balík na správnu adresu.,sk
+90,Diana Čermáková,diana.c@centrum.cz,2026-04-16,cena,3,Cena je na hranici. Mohlo by být levnější.,cs
+91,Andrew Harris,a.harris@gmail.com,2026-04-17,zakaznicka podpora,5,Best customer service I've experienced!,en
+92,Vít Kolář,vit.k@email.cz,,produkt,5,Jednička! Nic lepšího jsem nekoupil.,cs
+93,Blanka Tichá,blanka.t@seznam.cz,2026-04-19,celkova spokojenost,4,Velmi spokojená se vším.,cs
+94,Ctibor Málek,ctibor.m@firma.cz,2026-04-20,zakaznicka podpora,2,Nekompetentní pracovníci na lince.,cs
+95,Helena Šimůnková,helena.s@email.cz,2026-04-21,dodani,4,Standardní doručení. Vše ok.,cs
+96,Rebecca Martinez,r.martinez@yahoo.com,2026-04-22,produkt,4,Nice product. Happy with purchase.,en
+97,Lubomír Havel,lubomir.h@centrum.cz,2026-04-23,produkt,4,Dobrá volba. Jsem spokojen.,cs
+98,Jitka Urbanová,jitka.u@email.cz,2026-04-24,cena,1,Absolutně předražené! Neakceptovatelné.,cs
+99,Miroslav Krejčí,miroslav.k@gmail.com,2026-04-25,celkova spokojenost,5,Perfektní od objednání po doručení.,cs
+100,Tatiana Ondrejková,tatiana.o@post.sk,2026-04-26,produkt,4,Dobrý produkt. Splnil účel.,sk
+101,David Wilson,d.wilson@company.com,2026-04-27,dodani,3,Delivery took longer than expected.,en
+102,Vratislav Staněk,vratislav.s@email.cz,2026-04-28,zakaznicka podpora,5,Bezchybná komunikace!,cs
+103,Nela Kašparová,nela.k@firma.cz,2026-04-29,produkt,5,Wow efekt! Překrásné zpracování.,cs
+104,Jan Novák,jan.novak@email.cz,2026-01-15,produkt,4,Velmi dobrý produkt. Splnil ocekavani.,cs
+105,Rastislav Baláž,rastislav.b@azet.sk,2026-05-01,dodani,,Doručenie OK ale bez sledovacieho čísla.,sk
+106,Emily Thomas,e.thomas@gmail.com,2026-05-02,celkova spokojenost,4,Good overall experience. Would buy again.,en
+107,Bohumil Havlíček,bohumil.h@email.cz,2026-05-03,produkt,3,Průměrný produkt. Čekal jsem víc.,cs
+108,Věra Machová,vera.m@centrum.cz,2026-05-04,cena,3,Cena odpovídá. Nic zásadního.,cs
+109,Antonín Růžek,antonin.r@seznam.cz,2026-05-05,celkova spokojenost,4,Solidní zkušenost. Doporučuji.,cs
+110,Magdaléna Tomanová,magdalena.t@email.cz,2026-05-06,zakaznicka podpora,4,Příjemná a vstřícná podpora.,cs
+111,Chris Robinson,c.robinson@outlook.com,2026-05-07,produkt,3,Above average product quality.,en
+112,Libor Kadlec,libor.k@firma.cz,2026-05-08,dodani,5,Bleskové doručení! Do 24 hodin.,cs
+113,Otakar Bárta,otakar.b@email.cz,,cena,3,Přijatelná cena za danou kvalitu.,cs
+114,Eliška Součková,eliska.s@gmail.com,2026-05-11,produkt,4,Hezký a funkční produkt.,cs
+115,Milan Bláha,milan.b@centrum.cz,2026-05-12,celkova spokojenost,5,Naprosto skvělé! Jsem fanoušek.,cs
+116,Amanda Garcia,a.garcia@yahoo.com,2026-05-13,zakaznicka podpora,3,Support was okay. Nothing great.,en
+117,Jaroslava Macháčková,jaroslava.m@email.cz,,zakaznicka podpora,3,Podpora funguje ale s omezenou pracovní dobou.,cs
+118,Vlastimil Šimek,vlastimil.s@firma.cz,2026-05-15,produkt,4,Kvalita v normě. Žádné překvapení.,cs
+119,Bohdan Vlček,bohdan.v@email.cz,2026-05-17,dodani,2,Zpožděné doručení o 5 dní.,cs
+120,Daniela Beránková,daniela.b@seznam.cz,,cena,4,Za tuto cenu výborná koupě!,cs
+121,Kevin Lewis,k.lewis@company.com,2026-05-19,produkt,5,Outstanding quality! Highly recommend.,en
+122,Čestmír Toman,cestmir.t@centrum.cz,2026-05-20,celkova spokojenost,4,Bez připomínek. Vše proběhlo hladce.,cs
+123,Růžena Hanáková,ruzena.h@email.cz,2026-05-21,zakaznicka podpora,1,Absolutní nezájem o zákazníka!,cs
+124,Oldřich Bílek,oldrich.b@firma.cz,2026-05-22,produkt,5,Jednoznačně nejlepší na trhu!,cs
+125,Marta Šťastná,marta.s@gmail.com,2026-05-23,dodani,4,Doručení proběhlo standardně.,cs
+126,Rachel Walker,r.walker@outlook.com,2026-05-24,cena,2,Overpriced for what it is.,en
+127,Bronislav Kříž,bronislav.k@email.cz,2026-05-25,cena,2,Mohlo by stát polovinu.,cs
+128,Miriam Hrušková,miriam.h@post.sk,,produkt,3,Priemerný produkt. Nič špeciálne.,sk
+129,Aleš Konečný,ales.k@centrum.cz,2026-05-27,celkova spokojenost,,Zatím nemám kompletní názor.,cs
+130,Darina Šusterová,darina.s@email.cz,2026-05-28,zakaznicka podpora,4,Ochotný přístup. Děkuji za pomoc.,cs
+131,Thomas Hall,t.hall@gmail.com,2026-05-29,dodani,5,Lightning fast delivery!,en
+132,Slavomír Matějka,slavomir.m@firma.cz,2026-05-30,produkt,4,Dobrý produkt za rozumné peníze.,cs
+133,Karla Jandová,karla.j@seznam.cz,2026-05-31,cena,3,Cena na hraně ale kvalita to nahrazuje.,cs
+134,Hedvika Müllerová,hedvika.m@email.cz,2026-06-02,celkova spokojenost,5,Naprosto bezchybný nákup!,cs
+135,Přemysl Čech,premysl.c@centrum.cz,,produkt,4,Líbí se mi design i funkčnost.,cs
+136,Nicole Young,n.young@yahoo.com,2026-06-04,produkt,4,Solid product. Would purchase again.,en
+137,Zdena Kratochvílová,zdena.k@email.cz,2026-06-05,zakaznicka podpora,5,Perfektní servis od A do Z!,cs
+138,Bohumír Pech,bohumir.p@firma.cz,2026-06-06,dodani,3,Doručení ok ale bez avíza.,cs
+139,Jozef Kollár,jozef.k@azet.sk,2026-06-07,produkt,4,Kvalitný tovar za primeranú cenu.,sk
+140,Libuše Nová,libuse.n@gmail.com,2026-06-08,cena,4,Férová cena. Souhlasím s hodnocením ostatních.,cs
+141,Ryan King,r.king@company.com,2026-06-09,celkova spokojenost,5,Couldn't be happier! Perfect!,en
+142,Svatopluk Hájek,svatopluk.h@email.cz,2026-06-10,celkova spokojenost,4,Příjemná nákupní zkušenost.,cs
+143,Dušan Kvapil,dusan.k@firma.cz,2026-06-12,produkt,5,Super produkt! Nekupujte jinde.,cs
+144,Erika Soukupová,erika.s@email.cz,,zakaznicka podpora,2,Čekala jsem na odpověď 10 dní.,cs
+145,Patricia Adams,p.adams@outlook.com,2026-06-14,produkt,1,Product broke after one week!,en
+146,Kazimír Bartoň,kazimir.b@seznam.cz,2026-06-15,dodani,4,Solidní doručení. Doporučuji.,cs
+147,Marcela Řeháčková,marcela.r@post.sk,2026-06-16,cena,3,Trochu drahšie ale kvalita je OK.,sk
+148,Norbert Sýkora,norbert.s@centrum.cz,2026-06-17,celkova spokojenost,5,Top obchod! Nic lepšího jsem nezažil.,cs
+149,Aneta Chrástková,aneta.ch@email.cz,2026-06-18,produkt,4,Povedený produkt. Těším se na novinky.,cs
+150,Brandon Wright,b.wright@gmail.com,2026-06-19,zakaznicka podpora,4,Helpful support team. Quick response.,en
+151,Ladislav Pekárek,ladislav.p@firma.cz,,produkt,4,Dobrá kvalita. Odpovídá popisu.,cs
+152,Iva Zelinková,iva.z@email.cz,2026-06-21,cena,1,Za tyhle peníze jsem čekala luxus!,cs
+153,Radovan Černík,radovan.c@centrum.cz,,dodani,5,Bezproblémové doručení. Díky!,cs
+154,Ashley Nelson,a.nelson@yahoo.com,2026-06-24,produkt,3,Product is okay. Not amazing.,en
+155,Bedřich Straka,bedrich.s@email.cz,2026-06-25,celkova spokojenost,4,Slušná zkušenost bez problémů.,cs
+156,Pavlína Valentová,pavlina.v@gmail.com,2026-06-26,zakaznicka podpora,4,Milá a profesionální podpora.,cs
+157,Kornel Fekete,kornel.f@azet.sk,2026-06-27,produkt,5,Výborný produkt! Veľká spokojnosť.,sk
+158,Růžena Tichá,ruzena.t@firma.cz,2026-06-28,produkt,3,Průměrné. Na trhu jsou lepší alternativy.,cs
+159,Justin Baker,j.baker@company.com,2026-06-29,cena,4,Reasonable price for premium quality.,en
+160,Květoslav Uher,kvetoslav.u@email.cz,2026-06-30,cena,4,Férový poměr cena/kvalita.,cs
+161,Taťána Novotná,tatana.n@centrum.cz,,dodani,2,Kurýr přišel bez ohlášení když jsem nebyla doma.,cs
+162,Samuel Mitchell,s.mitchell@outlook.com,2026-07-03,dodani,4,Smooth delivery process.,en
+163,Cyril Kalousek,cyril.k@firma.cz,2026-07-04,produkt,5,Špičková kvalita! Plná spokojenost.,cs
+164,Olga Burešová,olga.b@email.cz,2026-07-05,zakaznicka podpora,3,Podpora funguje ale jen v pracovní dny.,cs
+165,Dobromila Kratochvílová,dobromila.k@gmail.com,2026-07-06,celkova spokojenost,4,Celkově kladné hodnocení. Malé výhrady k balení.,cs
+166,Tibor Šustek,tibor.s@post.sk,2026-07-08,produkt,4,Dobrý produkt. Odporúčam všetkým.,sk
+167,Nicole Roberts,n.roberts@gmail.com,2026-07-09,produkt,5,Love it! Best purchase this year.,en
+168,Arnošt Dědek,arnost.d@email.cz,2026-07-10,cena,3,Akceptovatelná cena. Nic výjimečného.,cs
+169,Zdislava Machová,zdislava.m@firma.cz,,dodani,4,Rychlé a spolehlivé doručení.,cs
+170,Vladimíra Pešková,vladimira.p@email.cz,2026-07-13,celkova spokojenost,5,Maximální spokojenost!,cs
+171,Christopher Hill,c.hill@company.com,2026-07-14,zakaznicka podpora,4,Professional and courteous support.,en
+172,Boleslav Mrázek,boleslav.m@centrum.cz,2026-07-15,produkt,4,Kvalitní zpracování. Bez výhrad.,cs
+173,Danuše Janíčková,danuse.j@email.cz,2026-07-16,cena,2,Příliš drahé za průměrnou kvalitu.,cs
+174,Edita Šafářová,edita.s@gmail.com,2026-07-18,zakaznicka podpora,5,Bezchybný zákaznický servis!,cs
+175,Jozef Kováč,jozef.kovac@azet.sk,2026-07-19,dodani,3,Dodanie trvalo dlhšie ako bolo sľúbené.,sk
+176,Melissa Campbell,m.campbell@yahoo.com,2026-07-20,produkt,4,Well-made product. Satisfied.,en
+177,Prokop Tichý,prokop.t@firma.cz,,produkt,5,Absolutní jednička!,cs
+178,Stanislava Kubešová,stanislava.k@email.cz,2026-07-22,celkova spokojenost,,Ještě hodnotím. Potřebuji víc času.,cs
+179,Brian Parker,b.parker@company.com,2026-07-23,cena,3,Average pricing. Expected less.,en
+180,Vladislav Špaček,vladislav.s@seznam.cz,2026-07-24,cena,3,Za tu cenu bych čekal víc.,cs
+181,Anežka Dvořáčková,anezka.d@email.cz,2026-07-25,produkt,4,Příjemně překvapená kvalitou.,cs
+182,Kristián Bošanský,kristian.b@azet.sk,2026-07-26,zakaznicka podpora,4,Rýchla a profesionálna podpora.,sk
+183,Milada Štefanová,milada.s@centrum.cz,2026-07-27,dodani,4,Standardní doručení bez problémů.,cs
+184,Megan Collins,m.collins@outlook.com,2026-07-28,celkova spokojenost,5,Amazing shopping experience!,en
+185,Blahoslav Hrdina,blahoslav.h@firma.cz,,produkt,4,Solidní produkt. Doporučuji.,cs
+186,Radmila Jindrová,radmila.j@email.cz,,celkova spokojenost,4,Dobrý obchod. Ráda se vrátím.,cs
+187,Kevin Stewart,k.stewart@gmail.com,2026-07-31,produkt,3,Product is fine. Nothing to complain about.,en
